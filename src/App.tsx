@@ -158,7 +158,7 @@ function App() {
           {/* Logo */}
           <a href="#top" className="shrink-0">
             <img
-              src="/logo۱-2-e1790680821107.png"
+    src={`${import.meta.env.BASE_URL}logo۱-2-e1790680821107.png`}
               className="h-auto w-20 sm:w-24"
               alt="لوگوی مجلس آرا"
             />
